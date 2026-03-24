@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+*.map
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# State files
+.visibility-state*.json
+.DS_Store
+
+# Artifacts (runtime state)
+artifacts/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test coverage
+coverage/
+
+# Temporary files
+tmp/
+temp/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
